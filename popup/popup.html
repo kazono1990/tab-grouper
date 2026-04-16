@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tab Grouper</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Tab Grouper</h1>
+
+    <div class="row">
+      <span class="label">自動グループ化</span>
+      <label class="toggle">
+        <input type="checkbox" id="autoGroupToggle" />
+        <span class="slider"></span>
+      </label>
+    </div>
+
+    <div class="row">
+      <span class="label">グループを折りたたむ</span>
+      <label class="toggle">
+        <input type="checkbox" id="collapseToggle" />
+        <span class="slider"></span>
+      </label>
+    </div>
+
+    <div class="row">
+      <span class="label">サブドメインをまとめる</span>
+      <label class="toggle">
+        <input type="checkbox" id="etld1Toggle" />
+        <span class="slider"></span>
+      </label>
+    </div>
+
+    <button id="groupNowBtn">今すぐ全タブを整理</button>
+    <button id="ungroupAllBtn" class="secondary">全グループを解除</button>
+
+    <div class="section-title">除外ドメイン</div>
+    <div class="exclude-row">
+      <input type="text" id="excludeInput" placeholder="example.com" />
+      <button id="addExcludeBtn" class="small">追加</button>
+    </div>
+    <ul id="excludeList"></ul>
+
+    <p id="status" class="status"></p>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>
